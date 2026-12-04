@@ -56,20 +56,20 @@
  <Channel Name="Gobo">
   <Group Byte="0">Gobo</Group>
   <Capability Min="0" Max="7">No Gobo</Capability>
-  <Capability Min="8" Max="16" Preset="GoboMacro" Res1="Beam_480W/Spot.png">Spot</Capability>
-  <Capability Min="17" Max="24" Preset="GoboMacro" Res1="Beam_480W/Dot.png">Dot</Capability>
-  <Capability Min="25" Max="33" Preset="GoboMacro" Res1="Beam_480W/Triangle.png">Triangle</Capability>
-  <Capability Min="34" Max="42" Preset="GoboMacro" Res1="Beam_480W/TriangleLines.png">Triangle Lines</Capability>
-  <Capability Min="43" Max="51" Preset="GoboMacro" Res1="Beam_480W/Burst.png">Burst</Capability>
-  <Capability Min="52" Max="58" Preset="GoboMacro" Res1="Beam_480W/Plus.png">+</Capability>
-  <Capability Min="59" Max="67" Preset="GoboMacro" Res1="Beam_480W/Squiggle.png">~</Capability>
-  <Capability Min="68" Max="75" Preset="GoboMacro" Res1="Beam_480W/6Dots.png">6 Dot Circle</Capability>
-  <Capability Min="76" Max="84" Preset="GoboMacro" Res1="Beam_480W/Scratch.png">Scratch</Capability>
-  <Capability Min="85" Max="92" Preset="GoboMacro" Res1="Beam_480W/3Lines.png">3 Lines</Capability>
-  <Capability Min="93" Max="101" Preset="GoboMacro" Res1="Beam_480W/Flower.png">Flower</Capability>
-  <Capability Min="102" Max="109" Preset="GoboMacro" Res1="Beam_480W/4Dots.png">4 Dots</Capability>
-  <Capability Min="110" Max="118" Preset="GoboMacro" Res1="Beam_480W/Splash.png">Splash</Capability>
-  <Capability Min="119" Max="127" Preset="GoboMacro" Res1="Beam_480W/DashCircle.png">DashCircle</Capability>
+  <Capability Min="8" Max="16" Preset="GoboMacro" Res1="Beam_450W/Spot.png">Spot</Capability>
+  <Capability Min="17" Max="24" Preset="GoboMacro" Res1="Beam_450W/Dot.png">Dot</Capability>
+  <Capability Min="25" Max="33" Preset="GoboMacro" Res1="Beam_450W/Triangle.png">Triangle</Capability>
+  <Capability Min="34" Max="42" Preset="GoboMacro" Res1="Beam_450W/TriangleLines.png">Triangle Lines</Capability>
+  <Capability Min="43" Max="51" Preset="GoboMacro" Res1="Beam_450W/Burst.png">Burst</Capability>
+  <Capability Min="52" Max="58" Preset="GoboMacro" Res1="Beam_450W/Plus.png">+</Capability>
+  <Capability Min="59" Max="67" Preset="GoboMacro" Res1="Beam_450W/Squiggle.png">~</Capability>
+  <Capability Min="68" Max="75" Preset="GoboMacro" Res1="Beam_450W/6Dots.png">6 Dot Circle</Capability>
+  <Capability Min="76" Max="84" Preset="GoboMacro" Res1="Beam_450W/Scratch.png">Scratch</Capability>
+  <Capability Min="85" Max="92" Preset="GoboMacro" Res1="Beam_450W/3Lines.png">3 Lines</Capability>
+  <Capability Min="93" Max="101" Preset="GoboMacro" Res1="Beam_450W/Flower.png">Flower</Capability>
+  <Capability Min="102" Max="109" Preset="GoboMacro" Res1="Beam_450W/4Dots.png">4 Dots</Capability>
+  <Capability Min="110" Max="118" Preset="GoboMacro" Res1="Beam_450W/Splash.png">Splash</Capability>
+  <Capability Min="119" Max="127" Preset="GoboMacro" Res1="Beam_450W/DashCircle.png">DashCircle</Capability>
   <Capability Min="128" Max="191" Preset="RotationClockwiseFastToSlow">Forward from fast to slow</Capability>
   <Capability Min="192" Max="255" Preset="RotationCounterClockwiseSlowToFast">Backward from slow to fast</Capability>
  </Channel>
